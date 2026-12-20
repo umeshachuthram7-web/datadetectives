@@ -50,7 +50,7 @@ On Kaggle, set `--data-root` to the attached dataset directory, for example `/ka
 ## Notebook and publication links
 
 - Kaggle notebook: https://www.kaggle.com/code/umeshachuthramvelaga/notebook7faf7ee85f/edit
-- Public GitHub repository: **[add after publishing]**
+- Public GitHub repository: https://github.com/umeshachuthram7-web/datadetectives
 - Zenodo DOI: **[add after creating a Zenodo release]**
 
 ## Scope and limitations
