@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 venv/
 data/
+Train.csv
+Test.csv
 *.pt
 *.pth
-*.csv
